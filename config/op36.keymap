@@ -62,13 +62,13 @@
         };
 
         btl {
-            bindings = <&mo 6>;
+            bindings = <&mo 4>;
             key-positions = <30 32>;
             layers = <0>;
         };
 
         btr {
-            bindings = <&mo 6>;
+            bindings = <&mo 4>;
             key-positions = <33 35>;
             layers = <0>;
         };
@@ -151,7 +151,7 @@
             bindings = <
   &kp LCMD               &kp F1  &kp F2   &kp F3       &kp F4                             &kp C_MUTE  &kp C_VOL_DN    &kp C_VOLUME_UP  &kp C_BRI_DN  &hmr RCMD C_BRI_UP
   &kp LCTRL              &kp F5  &kp F6   &kp F7       &kp F8                             &kp LEFT    &kp DOWN_ARROW  &kp UP_ARROW     &kp RIGHT     &hmr RCTRL CAPSLOCK
-  &hml LALT PRINTSCREEN  &kp F9  &kp F10  &kp F11      &kp F12                            &kp HOME    &kp PG_DN       &kp PG_UP        &kp END       &hmr RIGHT_ALT RC(PRINTSCREEN)
+  &hml LALT PRINTSCREEN  &kp F9  &kp F10  &kp F11      &kp F12                            &kp HOME    &kp PG_DN       &kp PG_UP        &kp END       &hmr (RIGHT_ALT) RC(PRINTSCREEN)
                                           &kp LS(TAB)  &trans   &kp ESCAPE    &kp DELETE  &trans      &kp TILDE
             >;
 
@@ -168,30 +168,12 @@
             >;
         };
 
-        gaming {
-            bindings = <
-  &kp CAPS   &kp Q  &kp W  &kp E     &kp R                                  &kp T    &kp Y   &kp U  &kp I  &kp O
-  &kp LSHFT  &kp A  &kp S  &kp D     &kp F                                  &kp G    &kp H   &kp J  &kp K  &kp L
-  &kp LCTRL  &kp Z  &kp X  &kp C     &kp V                                  &kp B    &kp N   &kp M  &kp P  &trans
-                           &kp LALT  &kp SPACE  &lt_hold 5 RET    &kp BSPC  &kp TAB  &trans
-            >;
-        };
-
-        num_gaming {
-            bindings = <
-  &kp ESC  &kp N1  &kp N2  &kp N3  &kp N4                    &trans  &trans  &trans  &trans  &trans
-  &kp F5   &kp N5  &kp N6  &kp N7  &kp N8                    &trans  &trans  &trans  &trans  &trans
-  &kp F8   &kp M   &kp I   &kp N9  &kp N0                    &trans  &trans  &trans  &trans  &trans
-                           &to 0   &trans  &trans    &trans  &trans  &to 0
-            >;
-        };
-
         adj {
             bindings = <
   &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4                    &bt BT_SEL 4  &bt BT_SEL 3  &bt BT_SEL 2  &bt BT_SEL 1  &bt BT_SEL 0
   &none         &none         &none         &bt BT_CLR    &out OUT_BLE                    &out OUT_BLE  &bt BT_CLR    &none         &none         &none
   &bootloader   &none         &none         &none         &out OUT_USB                    &out OUT_USB  &none         &none         &none         &studio_unlock
-                                            &trans        &to 4         &trans    &trans  &to 4         &trans
+                                            &trans        &trans        &trans    &trans  &trans        &trans
             >;
 
             display-name = "Adjust";
