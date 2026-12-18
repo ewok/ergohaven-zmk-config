@@ -4,7 +4,6 @@
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/outputs.h>
-#include <dt-bindings/zmk/pointing.h>
 
 / {
     behaviors {
@@ -62,20 +61,14 @@
         };
 
         btl {
-            bindings = <&mo 4>;
+            bindings = <&mo 3>;
             key-positions = <30 32>;
             layers = <0>;
         };
 
         btr {
-            bindings = <&mo 4>;
-            key-positions = <33 35>;
-            layers = <0>;
-        };
-
-        mouse {
             bindings = <&mo 3>;
-            key-positions = <33 34>;
+            key-positions = <33 35>;
             layers = <0>;
         };
 
@@ -108,18 +101,6 @@
             key-positions = <2 3>;
             layers = <1>;
         };
-
-        mouse2 {
-            bindings = <&mo 3>;
-            key-positions = <32 31>;
-            layers = <0>;
-        };
-
-        esc {
-            bindings = <&kp ESCAPE>;
-            key-positions = <16 17>;
-            layers = <2>;
-        };
     };
 
     keymap {
@@ -138,10 +119,10 @@
 
         sym_en {
             bindings = <
-  &hml LCMD NUMBER_1   &kp N2    &kp N3        &kp N4     &kp N5                                 &kp PERCENT            &kp UNDER         &kp HASH         &kp BACKSLASH  &hmr RCMD LEFT_BRACKET
-  &hml LCTRL NUMBER_6  &kp N7    &kp N8        &kp N9     &kp N0                                 &kp LEFT_PARENTHESIS   &kp LEFT_BRACKET  &kp LEFT_BRACE   &kp LESS_THAN  &hmr RCTRL SINGLE_QUOTE
-  &hml LEFT_ALT EQUAL  &kp FSLH  &kp ASTERISK  &kp MINUS  &kp PLUS                               &kp RIGHT_PARENTHESIS  &kp RBKT          &kp RIGHT_BRACE  &kp GT         &hmr RIGHT_ALT DOUBLE_QUOTES
-                                               &kp PIPE   &trans    &kp ESCAPE    &kp BACKSPACE  &trans                 &kp GRAVE
+  &hml LCMD NUMBER_1  &kp N2  &kp N3  &kp PLUS   &kp ASTERISK                               &kp PERCENT            &kp UNDER         &kp HASH         &kp BACKSLASH  &hmr RCMD LEFT_BRACKET
+  &hml LCTRL N4       &kp N5  &kp N6  &kp MINUS  &kp SLASH                                  &kp LEFT_PARENTHESIS   &kp LEFT_BRACKET  &kp LEFT_BRACE   &kp LESS_THAN  &hmr RCTRL SINGLE_QUOTE
+  &hml LEFT_ALT N7    &kp N8  &kp N9  &kp N0     &kp EQUAL                                  &kp RIGHT_PARENTHESIS  &kp RBKT          &kp RIGHT_BRACE  &kp GT         &hmr RIGHT_ALT DOUBLE_QUOTES
+                                      &kp PIPE   &trans        &kp ESCAPE    &kp BACKSPACE  &trans                 &kp GRAVE
             >;
 
             display-name = "Symbols";
@@ -156,16 +137,6 @@
             >;
 
             display-name = "Navigation";
-        };
-
-        mouse {
-            display-name = "Navigation";
-            bindings = <
-  &kp LCMD   &mkp RCLK       &mmv MOVE_UP    &mkp LCLK        &mkp MCLK                          &mkp MCLK       &mkp LCLK       &mmv MOVE_UP    &mkp RCLK        &kp RGUI
-  &kp LCTRL  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &none                              &none           &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &kp RCTRL
-  &kp LALT   &msc SCRL_LEFT  &msc SCRL_UP    &msc SCRL_DOWN   &msc SCRL_RIGHT                    &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_UP    &msc SCRL_RIGHT  &kp RALT
-                                             &trans           &trans           &trans    &trans  &trans          &trans
-            >;
         };
 
         adj {
